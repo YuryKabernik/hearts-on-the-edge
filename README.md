@@ -6,6 +6,9 @@ the Orangery, the Board of Honor, the Library), meet the book's characters, and 
 
 Live site (once deployed): `https://YuryKabernik.github.io/hearts-on-the-edge/`
 
+> **Working with an AI agent?** Read the root `AGENTS.md` and `docs/SPEC.md` first — they hold the
+> guardrails and structural contract and are kept short on purpose; this README won't repeat them.
+
 ## Tech stack
 
 Plain HTML/CSS/JS — **no build step, no framework, no npm dependencies**. Every file under `public/` is
