@@ -1,0 +1,157 @@
+{
+  "common": {
+    "bookTitle": "Herzen am Abgrund",
+    "preorder": "Vorbestellen",
+    "cleanViewShow": "Ganz ansehen",
+    "cleanViewLabelShow": "Hintergrund vollständig anzeigen",
+    "cleanViewLabelHide": "Zurück",
+    "cleanViewHideText": "Zurück",
+    "allLocations": "Alle Schauplätze",
+    "closeMenu": "Schließen",
+    "tagline": "Ein Spaziergang durch die Akademie",
+    "locationsNavLabel": "Schauplätze",
+    "tabLocation": "Schauplatz",
+    "tabCharacters": "Figuren",
+    "langName": "DE",
+    "footer": {
+      "socialHeading": "Folgt uns",
+      "vk": "VK",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "author": "Autorenseite",
+      "publisher": "Verlag",
+      "preview": "Leseprobe",
+      "copyright": "© Herzen am Abgrund. Text und Bilder sind Platzhalter für diese Seitenvorschau."
+    },
+    "noCharacters": "Hier ist noch niemand — gehen Sie ins Gebäude, um sie zu treffen."
+  },
+  "pages": {
+    "home": {
+      "full": "Der Platz vor der Akademie",
+      "short": "Platz",
+      "sidebar": "[DE Übersetzung ausstehend] Abendsonne fällt auf die schmiedeeisernen Tore der Elite-Akademie „Iceberg“. Jenseits der Schwelle liegen drei Wege: der Haupteingang zur Eingangshalle, ein Pfad links zum Fußballfeld und eine Glasgalerie rechts zum Orangerie.",
+      "nav": {
+        "mainHall": "Eingangshalle",
+        "football": "Feld",
+        "orangerie": "Orangerie"
+      },
+      "characters": []
+    },
+    "mainHall": {
+      "full": "Eingangshalle",
+      "short": "Eingangshalle",
+      "sidebar": "[DE Übersetzung ausstehend] Marmorsäulen, der Duft von frischem Kaffee aus dem Buffet und das Echo von hunderten Schritten -- die Eingangshalle begrüßt jeden Neuankömmling.",
+      "nav": {
+        "boardOfHonor": "Ehrentafel",
+        "library": "Bibliothek",
+        "back": "Platz"
+      },
+      "characters": [
+        {
+          "id": "edward-grossman",
+          "name": "Edward Grossman",
+          "role": "Schulleiter",
+          "quote": "[DE TODO] „Ich erinnere mich an alle. Besonders an die, die unbemerkt bleiben wollen.“",
+          "bio": "[DE Übersetzung ausstehend] Ein strenger, aber gerechter Schulleiter, für den die Akademie sein Lebenswerk ist.",
+          "image": "assets/img/characters/edward-grossman.svg"
+        }
+      ]
+    },
+    "footballField": {
+      "full": "Fußballfeld",
+      "short": "Feld",
+      "sidebar": "[DE Übersetzung ausstehend] Die Tribünen leeren sich erst spät am Abend -- hier wird mehr entschieden als nur Spiele.",
+      "nav": {
+        "back": "Platz"
+      },
+      "characters": [
+        {
+          "id": "timofey-volkov",
+          "name": "Timofey Wolkow",
+          "role": "Mannschaftskapitän",
+          "quote": "[DE TODO] „Das Feld verzeiht keine Schwäche. Ich auch nicht.“",
+          "bio": "[DE Übersetzung ausstehend] Der Anführer der Mannschaft, gewohnt zu gewinnen.",
+          "image": "assets/img/characters/timofey-volkov.svg"
+        }
+      ]
+    },
+    "orangerie": {
+      "full": "Orangerie",
+      "short": "Orangerie",
+      "sidebar": "[DE Übersetzung ausstehend] Glasgewölbe, der schwere Duft von Blumen und der einzige Ort in der Akademie, an dem man wirklich allein sein kann.",
+      "nav": {
+        "back": "Platz"
+      },
+      "characters": [
+        {
+          "id": "irene-lefevre",
+          "name": "Irene Lefevre",
+          "role": "Hüterin von Orangerie und Bibliothek",
+          "quote": "[DE TODO] „Pflanzen und Bücher bewahren Geheimnisse viel besser als Menschen.“",
+          "bio": "[DE Übersetzung ausstehend] Eine mysteriöse Frau, die länger als jeder andere an der Akademie arbeitet.",
+          "image": "assets/img/characters/irene-lefevre.svg"
+        }
+      ]
+    },
+    "boardOfHonor": {
+      "full": "Ehrentafel",
+      "short": "Ehrentafel",
+      "sidebar": "[DE Übersetzung ausstehend] Vergoldete Rahmen, strenge Gesichter, makellose Noten -- die Ehrentafel bewahrt die Namen der besten Schüler der Akademie. Dreht die Karten um, um mehr über die Figuren des Buches zu erfahren.",
+      "nav": {
+        "back": "Eingangshalle"
+      },
+      "characters": [
+        {
+          "id": "alisa-starova",
+          "name": "Alisa Starowa",
+          "role": "Hauptfigur",
+          "quote": "[DE TODO] „Ich habe nicht darum gebeten, besonders zu sein. Aber da es nun mal so ist...“",
+          "bio": "[DE Übersetzung ausstehend] Die Neue an der Akademie „Iceberg“, die sich nicht nur mit komplizierten Beziehungen zu Mitschülern, sondern auch mit einem Geheimnis des Schulgebäudes auseinandersetzen muss.",
+          "image": "assets/img/characters/alisa-starova.svg"
+        },
+        {
+          "id": "mark-snezhin",
+          "name": "Mark Snezhin",
+          "role": "Bester Freund und möglicher Rivale",
+          "quote": "[DE TODO] „Freunde lügen nicht. Manchmal schweigen sie nur.“",
+          "bio": "[DE Übersetzung ausstehend] Charmant und witzig, einer der wenigen, denen Alisa vertraut.",
+          "image": "assets/img/characters/mark-snezhin.svg"
+        },
+        {
+          "id": "victoria-dorn",
+          "name": "Victoria Dorn",
+          "role": "Beste Schülerin der Akademie",
+          "quote": "[DE TODO] „Die Ehrentafel duldet keine Konkurrenz. Merk dir das.“",
+          "bio": "[DE Übersetzung ausstehend] Eine kühle und ehrgeizige Musterschülerin, die es gewohnt ist, in allem die Beste zu sein.",
+          "image": "assets/img/characters/victoria-dorn.svg"
+        }
+      ]
+    },
+    "library": {
+      "full": "Bibliothek",
+      "short": "Bibliothek",
+      "sidebar": "[DE Übersetzung ausstehend] Knarrende alte Dielen, der Geruch von Papier und eine Stille, in der man die eigenen Gedanken hört -- die Bibliothek wurde zum Lieblingsort der Hauptfigur.",
+      "nav": {
+        "back": "Eingangshalle"
+      },
+      "characters": [
+        {
+          "id": "alisa-starova",
+          "name": "Alisa Starowa",
+          "role": "Hauptfigur",
+          "quote": "[DE TODO] „Hier, zwischen den Büchern, kann ich endlich ich selbst sein.“",
+          "bio": "[DE Übersetzung ausstehend] Hier findet Alisa nicht nur Ruhe, sondern auch die ersten Hinweise auf das Geheimnis der Akademie.",
+          "image": "assets/img/characters/alisa-starova.svg"
+        },
+        {
+          "id": "irene-lefevre",
+          "name": "Irene Lefevre",
+          "role": "Hüterin von Bibliothek und Orangerie",
+          "quote": "[DE TODO] „Dieses Buch findet dich von selbst, wenn die Zeit gekommen ist.“",
+          "bio": "[DE Übersetzung ausstehend] Aufmerksam und wortkarg, scheint sie immer zu wissen, welches Buch ein Schüler gerade braucht.",
+          "image": "assets/img/characters/irene-lefevre.svg"
+        }
+      ]
+    }
+  }
+}

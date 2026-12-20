@@ -1,0 +1,157 @@
+{
+  "common": {
+    "bookTitle": "Hearts on the Edge",
+    "preorder": "Pre-order",
+    "cleanViewShow": "View in full",
+    "cleanViewLabelShow": "Show background in full",
+    "cleanViewLabelHide": "Return",
+    "cleanViewHideText": "Return",
+    "allLocations": "All locations",
+    "closeMenu": "Close",
+    "tagline": "A walk through the academy",
+    "locationsNavLabel": "Locations",
+    "tabLocation": "Location",
+    "tabCharacters": "Characters",
+    "langName": "EN",
+    "footer": {
+      "socialHeading": "Follow us",
+      "vk": "VK",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "author": "Author's page",
+      "publisher": "Publisher",
+      "preview": "Read a preview",
+      "copyright": "© Hearts on the Edge. Text and artwork are placeholders for this site preview."
+    },
+    "noCharacters": "No one here yet — step inside the building to meet them."
+  },
+  "pages": {
+    "home": {
+      "full": "The Square in front of the Academy",
+      "short": "Square",
+      "sidebar": "[EN translation TODO] Evening sun falls on the wrought-iron gates of the elite \"Iceberg\" academy. Beyond the threshold lie three paths: the main entrance into the Entrance Hall, a trail to the left toward the Football Field, and a glass gallery to the right, into the Orangery.",
+      "nav": {
+        "mainHall": "Entrance Hall",
+        "football": "Field",
+        "orangerie": "Orangery"
+      },
+      "characters": []
+    },
+    "mainHall": {
+      "full": "Entrance Hall",
+      "short": "Entrance Hall",
+      "sidebar": "[EN translation TODO] Marble columns, the smell of fresh coffee from the buffet, and the echo of a few hundred students' footsteps -- the Entrance Hall greets every newcomer.",
+      "nav": {
+        "boardOfHonor": "Board of Honor",
+        "library": "Library",
+        "back": "Square"
+      },
+      "characters": [
+        {
+          "id": "edward-grossman",
+          "name": "Edward Grossman",
+          "role": "Headmaster",
+          "quote": "[EN TODO] “I remember everyone. Especially those who try to stay unnoticed.”",
+          "bio": "[EN translation TODO] A strict but fair headmaster for whom the Academy is his life's work.",
+          "image": "assets/img/characters/edward-grossman.svg"
+        }
+      ]
+    },
+    "footballField": {
+      "full": "Football Field",
+      "short": "Field",
+      "sidebar": "[EN translation TODO] The stands empty only late in the evening -- here, more than matches are decided.",
+      "nav": {
+        "back": "Square"
+      },
+      "characters": [
+        {
+          "id": "timofey-volkov",
+          "name": "Timofey Volkov",
+          "role": "Team captain",
+          "quote": "[EN TODO] “The field doesn't forgive weakness. Neither do I.”",
+          "bio": "[EN translation TODO] The team's leader, used to winning.",
+          "image": "assets/img/characters/timofey-volkov.svg"
+        }
+      ]
+    },
+    "orangerie": {
+      "full": "Orangery",
+      "short": "Orangery",
+      "sidebar": "[EN translation TODO] Glass vaults, the heavy scent of flowers, and the one place in the academy where you can truly be alone.",
+      "nav": {
+        "back": "Square"
+      },
+      "characters": [
+        {
+          "id": "irene-lefevre",
+          "name": "Irene Lefevre",
+          "role": "Keeper of the orangery and library",
+          "quote": "[EN TODO] “Plants and books keep secrets far better than people do.”",
+          "bio": "[EN translation TODO] A mysterious woman who has worked at the academy longer than anyone.",
+          "image": "assets/img/characters/irene-lefevre.svg"
+        }
+      ]
+    },
+    "boardOfHonor": {
+      "full": "Board of Honor",
+      "short": "Board of Honor",
+      "sidebar": "[EN translation TODO] Gilded frames, stern faces, flawless grades -- the Board of Honor holds the names of the academy's best students. Flip the cards to learn more about the book's characters.",
+      "nav": {
+        "back": "Entrance Hall"
+      },
+      "characters": [
+        {
+          "id": "alisa-starova",
+          "name": "Alisa Starova",
+          "role": "Main character",
+          "quote": "[EN TODO] “I didn't ask to be special. But since that's how it turned out...”",
+          "bio": "[EN translation TODO] The new girl at \"Iceberg\" academy, who must untangle not only complicated relationships with classmates but a mystery tied to the school building itself.",
+          "image": "assets/img/characters/alisa-starova.svg"
+        },
+        {
+          "id": "mark-snezhin",
+          "name": "Mark Snezhin",
+          "role": "Best friend and possible rival",
+          "quote": "[EN TODO] “Friends don't lie. Sometimes they just stay quiet.”",
+          "bio": "[EN translation TODO] Charming and witty, one of the few people Alisa trusts.",
+          "image": "assets/img/characters/mark-snezhin.svg"
+        },
+        {
+          "id": "victoria-dorn",
+          "name": "Victoria Dorn",
+          "role": "Top student of the academy",
+          "quote": "[EN TODO] “The Board of Honor doesn't tolerate competition. Remember that.”",
+          "bio": "[EN translation TODO] A cold and ambitious top student, used to being the best at everything.",
+          "image": "assets/img/characters/victoria-dorn.svg"
+        }
+      ]
+    },
+    "library": {
+      "full": "Library",
+      "short": "Library",
+      "sidebar": "[EN translation TODO] Creaking old floorboards, the smell of paper, and a silence in which you can hear your own thoughts -- the Library has become the main character's favorite refuge.",
+      "nav": {
+        "back": "Entrance Hall"
+      },
+      "characters": [
+        {
+          "id": "alisa-starova",
+          "name": "Alisa Starova",
+          "role": "Main character",
+          "quote": "[EN TODO] “Here, among the books, I can finally be myself.”",
+          "bio": "[EN translation TODO] It's in the library that Alisa finds not only peace, but the first clues to the academy's mystery.",
+          "image": "assets/img/characters/alisa-starova.svg"
+        },
+        {
+          "id": "irene-lefevre",
+          "name": "Irene Lefevre",
+          "role": "Keeper of the library and orangery",
+          "quote": "[EN TODO] “This book will find you itself, when the time comes.”",
+          "bio": "[EN translation TODO] Attentive and quiet, she always seems to know which book a student needs.",
+          "image": "assets/img/characters/irene-lefevre.svg"
+        }
+      ]
+    }
+  }
+}

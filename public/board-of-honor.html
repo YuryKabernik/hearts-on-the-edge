@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Доска почёта — Сердца на грани</title>
+<meta name="description" content="Виртуальная экскурсия по миру книги «Сердца на грани»." />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="board-of-honor" data-i18n-page="boardOfHonor">
+
+<header class="site-header">
+  <div class="header-cluster header-left">
+    <div class="lang-switch" role="group" aria-label="Язык / Language / Sprache">
+      <button type="button" data-lang="ru" aria-current="true">RU</button>
+      <button type="button" data-lang="en" aria-current="false">EN</button>
+      <button type="button" data-lang="de" aria-current="false">DE</button>
+    </div>
+  </div>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33Q12 27 2 29V8Q13 7 20 13Q27 7 38 8V29Q28 27 20 33ZM20 13V33M6 4Q13 4 20 9Q27 4 34 4M7 14L15 17M7 19L15 22M33 14L25 17M33 19L25 22"/></svg>
+    <span class="title-text" data-i18n="common.bookTitle">Сердца на грани</span>
+  </div>
+  <div class="header-cluster header-right">
+    <button type="button" id="clean" class="btn-pill" aria-label="Показать фон целиком" data-i18n-attr="aria-label:common.cleanViewLabelShow">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg>
+      <span data-i18n="common.cleanViewShow">Смотреть целиком</span>
+    </button>
+    <!-- TODO: point to the real preorder / storefront URL once available -->
+    <a id="preorder" class="btn-pill" href="#preorder" data-i18n="common.preorder">Предзаказ</a>
+  </div>
+</header>
+<main class="stage">
+  <img class="location-image" src="assets/img/locations/board-of-honor.svg" alt="" />
+  <div class="flip-cards" data-flip-cards aria-label="Персонажи"></div>
+  <nav class="story-links" aria-label="Переходы">
+    <a class="story-link story-link--back" href="main-hall.html" data-i18n="pages.boardOfHonor.nav.back">Фойе</a>
+  </nav>
+  <aside class="sidebar">
+    <div class="sidebar-tabs" role="tablist">
+      <button type="button" role="tab" id="tab-location" aria-controls="panel-location" aria-selected="true" data-i18n="common.tabLocation">Локация</button>
+      <button type="button" role="tab" id="tab-characters" aria-controls="panel-characters" aria-selected="false" data-i18n="common.tabCharacters">Персонажи</button>
+    </div>
+    <div class="sidebar-panels">
+      <div role="tabpanel" id="panel-location" aria-labelledby="tab-location">
+        <p data-i18n="pages.boardOfHonor.sidebar">Загрузка…</p>
+      </div>
+      <div role="tabpanel" id="panel-characters" aria-labelledby="tab-characters" hidden data-sidebar-characters></div>
+    </div>
+  </aside>
+</main>
+
+<footer class="tour-footer">
+  <section>
+    <article>
+      <span data-i18n="common.tagline">Прогулка по академии</span>
+      <h1 aria-live="polite" data-i18n="pages.boardOfHonor.full">Доска почёта</h1>
+    </article>
+    <button type="button" id="action" aria-expanded="false" data-i18n="common.allLocations">Все локации</button>
+  </section>
+  <nav aria-label="Локации" data-i18n-attr="aria-label:common.locationsNavLabel">
+    <button type="button" aria-current="false"><img src="assets/img/thumbs/home.svg" alt="" /><span data-i18n="pages.home.short">Площадь</span></button>
+    <button type="button" aria-current="false"><img src="assets/img/thumbs/main-hall.svg" alt="" /><span data-i18n="pages.mainHall.short">Фойе</span></button>
+    <button type="button" aria-current="true"><img src="assets/img/thumbs/board-of-honor.svg" alt="" /><span data-i18n="pages.boardOfHonor.short">Доска почёта</span></button>
+    <button type="button" aria-current="false"><img src="assets/img/thumbs/library.svg" alt="" /><span data-i18n="pages.library.short">Библиотека</span></button>
+    <button type="button" aria-current="false"><img src="assets/img/thumbs/football-field.svg" alt="" /><span data-i18n="pages.footballField.short">Поле</span></button>
+    <button type="button" aria-current="false"><img src="assets/img/thumbs/orangerie.svg" alt="" /><span data-i18n="pages.orangerie.short">Оранжерея</span></button>
+  </nav>
+</footer>
+
+<footer class="meta-footer">
+  <div class="social-links">
+    <span data-i18n="common.footer.socialHeading">Мы в соцсетях</span>
+    <!-- TODO: replace with real social profile links -->
+    <a href="#" data-i18n="common.footer.vk">ВКонтакте</a>
+    <a href="#" data-i18n="common.footer.telegram">Telegram</a>
+    <a href="#" data-i18n="common.footer.instagram">Instagram</a>
+  </div>
+  <div class="resource-links">
+    <!-- TODO: replace with real author / publisher / preview links -->
+    <a href="#" data-i18n="common.footer.author">Страница автора</a>
+    <a href="#" data-i18n="common.footer.publisher">Издательство</a>
+    <a href="#" data-i18n="common.footer.preview">Читать отрывок</a>
+  </div>
+  <p data-i18n="common.footer.copyright">© Сердца на грани.</p>
+</footer>
+
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/nav.js" defer></script>
+<script src="assets/js/flip-cards.js" defer></script>
+<script src="assets/js/analytics.js" defer></script>
+</body>
+</html>
