@@ -32,8 +32,8 @@ cosmetic (footer thumbnail sequence), not a navigation restriction.
 
 ## 4. Layout contract
 
-- **Header**: lang switch (left) · book title, centered (`common.bookTitle`) · clean-view + preorder
-  buttons (right). Fixed, not part of scroll.
+- **Header**: book title, centered (`common.bookTitle`) · clean-view + preorder buttons (right). Fixed,
+  not part of scroll.
 - **Stage** (`<main class="stage">`): full-bleed location image, no page scroll. Contains the
   `story-links` nav and the `<aside class="sidebar">` nested inside it (not a sibling) — this keeps the
   sidebar's `position:absolute` relative to the stage, clear of header/footer. Board of Honor additionally
@@ -44,11 +44,11 @@ cosmetic (footer thumbnail sequence), not a navigation restriction.
 - **Footer**: `tour-footer` (location-switcher thumbnails, all 6 slugs) + `meta-footer` (social links,
   author/publisher/preview links, copyright).
 
-## 5. Content data schema (`public/data/i18n/<lang>.json`)
+## 5. Content data schema (`public/data/i18n/ru.json`)
 
 ```
 common: { bookTitle, preorder, cleanView*, allLocations, closeMenu, tagline, locationsNavLabel,
-          tabLocation, tabCharacters, langName, noCharacters, footer: {...} }
+          tabLocation, tabCharacters, noCharacters, footer: {...} }
 pages.<pageKey>: {
   full, short,         # display names, long and short form
   sidebar,             # "Локация" tab body text
@@ -62,9 +62,9 @@ note this differs from the kebab-case file/slug names in §2).
 
 ## 6. Localization
 
-RU (`ru.json`) is canonical and default. EN/DE must mirror RU's full key set — same keys present in all
-three files, no omissions. Untranslated long-form copy is marked with an explicit TODO token (see existing
-`[EN translation TODO]` / `[DE Übersetzung ausstehend]`), never left blank or silently copied from RU.
+Russian only — `ru.json` is the sole and canonical content file. There is no language switcher; do not
+reintroduce multi-language support (other locale files, a `.lang-switch` UI, `localStorage`-based lang
+persistence) without an explicit request.
 
 ## 7. Non-functional requirements
 

@@ -25,7 +25,7 @@ public/                     <- GitHub Pages deployment root
   assets/
     css/style.css              shared layout: header, full-bleed stage, floating sidebar,
                                 location-switcher footer, meta footer, responsive rules
-    js/i18n.js                 loads data/i18n/<lang>.json and fills [data-i18n] elements
+    js/i18n.js                 loads data/i18n/ru.json and fills [data-i18n] elements
     js/nav.js                  global "virtual tour" nav: menu drawer, clean view,
                                 arrow-key / swipe cycling between locations
     js/flip-cards.js           Board of Honor flip cards + sidebar "Персонажи" tab, both
@@ -35,9 +35,7 @@ public/                     <- GitHub Pages deployment root
     img/thumbs/*.svg           small footer location-switcher thumbnails
     img/characters/*.svg       character portraits (placeholders)
   data/i18n/
-    ru.json                    default locale — full Russian copy
-    en.json                    English — UI chrome translated, long-form lore marked TODO
-    de.json                    German — UI chrome translated, long-form lore marked TODO
+    ru.json                    sole locale — full Russian copy
 scripts/
   generate-placeholder-images.py   regenerates the SVG placeholder artwork
   generate-pages.py                regenerates the 5 non-home HTML pages from a shared template
@@ -58,7 +56,7 @@ requires an HTTP origin.)
 
 ## Editing content
 
-All copy lives in `public/data/i18n/{ru,en,de}.json`, one file per language. Each file has:
+All copy lives in `public/data/i18n/ru.json`:
 
 - `common` — shared UI strings (header/footer buttons, labels).
 - `pages.<page>.full` / `.short` — the location's full and short display names.
@@ -71,13 +69,11 @@ All copy lives in `public/data/i18n/{ru,en,de}.json`, one file per language. Eac
 
 **All current Russian lore/character text is clearly marked placeholder** (`[Заглушка текста]` /
 `[Заглушка биографии]`) and should be replaced with real copy before launch. Location *names* (Площадь,
-Фойе, Доска почёта, Библиотека, Поле, Оранжерея) are final, not placeholders. English and German UI
-chrome is fully translated; the long-form lore/bio text in `en.json`/`de.json` is marked
-`[EN translation TODO]` / `[DE Übersetzung ausstehend]` and needs real translation.
+Фойе, Доска почёта, Библиотека, Поле, Оранжерея) are final, not placeholders.
 
 To add a 4th+ page, you'd need to: add an HTML file (copy an existing one and adjust IDs/links), add an
-entry under `pages` in all three locale files, and add it to the `ORDER` array in
-`assets/js/nav.js` plus a thumbnail/footer-nav button on every page.
+entry under `pages` in `ru.json`, and add it to the `ORDER` array in `assets/js/nav.js` plus a
+thumbnail/footer-nav button on every page.
 
 ## Replacing placeholder images
 
@@ -94,12 +90,6 @@ assets. **Replace them with real photography before launch:**
 3. Update the `<img>` tags (or switch to `<picture>` with `<source type="image/webp">` +
    a JPEG `<img>` fallback) in each HTML page and in `flip-cards.js`/`i18n.js`-rendered templates.
 4. Keep footer thumbnails small (≈160×90, a few KB) since they load on every page.
-
-## Localization
-
-RU is the default and primary language; EN and DE are switchable via the header language buttons. The
-choice is persisted in `localStorage` and re-applied via `fetch()` of the matching `data/i18n/<lang>.json`
-file (no page reload). See "Editing content" above for how to update copy.
 
 ## Analytics (Umami)
 

@@ -1,7 +1,10 @@
 /**
- * i18n.js — loads the active locale JSON and renders text into elements
- * carrying [data-i18n] attributes. Exposes window.HOTE.i18n for other
- * modules (nav.js, flip-cards.js) to read the already-fetched dictionary.
+ * i18n.js — loads the (sole) Russian locale JSON and renders text into
+ * elements carrying [data-i18n] attributes. Exposes window.HOTE.dict for
+ * other modules (nav.js, flip-cards.js) to read the fetched dictionary.
+ *
+ * The JSON-driven rendering is kept even though only one language exists,
+ * so copy edits stay in public/data/i18n/ru.json rather than inline HTML.
  *
  * Supported attributes:
  *   data-i18n="path.to.key"          -> sets textContent
@@ -14,22 +17,6 @@
 (function () {
   "use strict";
 
-  const SUPPORTED_LANGS = ["ru", "en", "de"];
-  const DEFAULT_LANG = "ru";
-  const STORAGE_KEY = "hote-lang";
-
-  function getStoredLang() {
-    try {
-      const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored && SUPPORTED_LANGS.includes(stored)) return stored;
-    } catch (e) { /* localStorage may be unavailable; fall back silently */ }
-    return DEFAULT_LANG;
-  }
-
-  function setStoredLang(lang) {
-    try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* ignore */ }
-  }
-
   function resolvePath(dict, path) {
     return path.split(".").reduce((acc, key) => (acc && key in acc ? acc[key] : undefined), dict);
   }
@@ -39,9 +26,9 @@
     return "data/i18n/";
   }
 
-  async function fetchDictionary(lang) {
-    const res = await fetch(`${dataBasePath()}${lang}.json`, { cache: "no-cache" });
-    if (!res.ok) throw new Error(`Failed to load locale "${lang}": ${res.status}`);
+  async function fetchDictionary() {
+    const res = await fetch(`${dataBasePath()}ru.json`, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`Failed to load locale: ${res.status}`);
     return res.json();
   }
 
@@ -64,31 +51,15 @@
       });
     });
 
-    document.documentElement.setAttribute("lang", window.HOTE.lang);
-    document.querySelectorAll(".lang-switch button").forEach((btn) => {
-      btn.setAttribute("aria-current", String(btn.dataset.lang === window.HOTE.lang));
-    });
-
     document.dispatchEvent(new CustomEvent("hote:i18n-applied", { detail: { dict } }));
   }
 
-  async function setLang(lang) {
-    if (!SUPPORTED_LANGS.includes(lang)) lang = DEFAULT_LANG;
-    window.HOTE.lang = lang;
-    setStoredLang(lang);
-    const dict = await fetchDictionary(lang);
+  window.HOTE = window.HOTE || {};
+  window.HOTE.lang = "ru";
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const dict = await fetchDictionary();
     window.HOTE.dict = dict;
     applyDictionary(dict);
-  }
-
-  window.HOTE = window.HOTE || {};
-  window.HOTE.setLang = setLang;
-  window.HOTE.SUPPORTED_LANGS = SUPPORTED_LANGS;
-
-  document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll(".lang-switch button").forEach((btn) => {
-      btn.addEventListener("click", () => setLang(btn.dataset.lang));
-    });
-    setLang(getStoredLang());
   });
 })();

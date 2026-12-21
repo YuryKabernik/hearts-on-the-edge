@@ -17,7 +17,7 @@ file's content in commits, comments, or other `AGENTS.md` files — reference th
 | Path | Purpose | Guardrails |
 |---|---|---|
 | `public/` | deployed site (HTML, CSS, JS, images, i18n data) | `public/AGENTS.md` |
-| `public/data/i18n/` | RU/EN/DE copy | `public/data/i18n/AGENTS.md` |
+| `public/data/i18n/` | Russian site copy | `public/data/i18n/AGENTS.md` |
 | `scripts/` | generators for derived files | `scripts/AGENTS.md` |
 | `.github/workflows/` | CI deploy | `.github/workflows/AGENTS.md` |
 | `docs/` | spec-driven contract (`SPEC.md`) | read-only reference, update only when the contract itself changes |

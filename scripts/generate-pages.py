@@ -26,13 +26,6 @@ HEAD = """<!doctype html>
 <body data-page="{page_slug}" data-i18n-page="{i18n_key}">
 
 <header class="site-header">
-  <div class="header-cluster header-left">
-    <div class="lang-switch" role="group" aria-label="Язык / Language / Sprache">
-      <button type="button" data-lang="ru" aria-current="true">RU</button>
-      <button type="button" data-lang="en" aria-current="false">EN</button>
-      <button type="button" data-lang="de" aria-current="false">DE</button>
-    </div>
-  </div>
   <div class="brand">
     <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33Q12 27 2 29V8Q13 7 20 13Q27 7 38 8V29Q28 27 20 33ZM20 13V33M6 4Q13 4 20 9Q27 4 34 4M7 14L15 17M7 19L15 22M33 14L25 17M33 19L25 22"/></svg>
     <span class="title-text" data-i18n="common.bookTitle">Сердца на грани</span>
